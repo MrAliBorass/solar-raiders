@@ -5,3 +5,4 @@
 - 2023-06-26: add pinata upload helper
 - 2023-06-28: style landing page
 - 2023-06-28: wire up wallet connect
+- 2023-06-29: add whitelist merkle verification
