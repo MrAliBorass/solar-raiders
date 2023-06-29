@@ -7,3 +7,4 @@
 - 2023-06-28: wire up wallet connect
 - 2023-06-29: add whitelist merkle verification
 - 2023-06-29: fix nonce handling in mint
+- 2023-06-29: update license headers
