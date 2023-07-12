@@ -10,3 +10,4 @@
 - 2023-06-29: update license headers
 - 2023-07-10: improve error handling in deploy script
 - 2023-07-12: configure hardhat network
+- 2023-07-12: style landing page
