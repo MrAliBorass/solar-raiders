@@ -11,3 +11,4 @@
 - 2023-07-10: improve error handling in deploy script
 - 2023-07-12: configure hardhat network
 - 2023-07-12: style landing page
+- 2023-07-22: add tests for the allowlist
